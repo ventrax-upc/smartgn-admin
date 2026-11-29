@@ -1,4 +1,3 @@
-# Derived from the AV4 integrated-local scope and the Gateway smoke assertions.
 Feature: Integrated service health in SmartGN Admin
 
   Scenario: List healthy registered services
